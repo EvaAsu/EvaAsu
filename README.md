@@ -9,7 +9,7 @@ The window supports **English and Arabic** (RTL). Use the language button in the
 Open PowerShell and paste (pinned to a release, replace `USERNAME`):
 
 ```powershell
-irm https://raw.githubusercontent.com/USERNAME/EvaAsu/v1.0.0/install.ps1 | iex
+irm https://raw.githubusercontent.com/EvaAsu/EvaAsu/v1.0.0/install.ps1 | iex
 ```
 
 Windows asks for Administrator rights, the installer verifies the SHA-256 of `EvaAsu.ps1`,
